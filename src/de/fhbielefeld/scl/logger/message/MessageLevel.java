@@ -8,5 +8,5 @@ package de.fhbielefeld.scl.logger.message;
  */
 public enum MessageLevel 
 {
-    INFO, WARNING, ERROR, CRITICAL_ERROR;
+    INFO, WARNING, ERROR, CRITICAL_ERROR, USER_ERROR;
 }
