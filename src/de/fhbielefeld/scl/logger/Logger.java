@@ -158,7 +158,12 @@ public class Logger {
      * @param message Message to log
      */
     public static void addMessage(Message message) {
-        Logger.getInstance().logMessage(message);
+        Logger logger = Logger.getInstance();
+        if (logger == null) {
+            System.err.println("Logger is not configured. Can not log message: " + message.getMessage());
+        } else {
+            logger.logMessage(message);
+        }
     }
 
     /**
