@@ -35,9 +35,8 @@ public class Logger {
      *
      * @param applicationName Name of the application to log messages from
      * @param processName Name of the process
-     * @param config Configuration object
      * @return Instance of logger
-     * @throws SCLLoggerException Thrown if the logger can not be reached
+     * @throws LoggerException Thrown if the logger can not be reached
      */
     public static Logger getInstance(String applicationName, String processName) throws LoggerException {
         if (instance == null) {
